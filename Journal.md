@@ -13,3 +13,10 @@ A Dragon IS-A Creature because it extends the Creature
 class. Inheritance allows subclasses to reuse common
 attributes and methods without duplicating code.
 Each subclass overrides react() to provide its own behavior.
+
+## Phase 3
+
+Polymorphism allows different creature types to be stored
+in a single array and processed using one loop.
+Each creature executes its own react() method.
+New creature types can be added without changing the loop.
