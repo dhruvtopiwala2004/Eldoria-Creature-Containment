@@ -6,3 +6,10 @@ Creating a shared Creature superclass allows different
 creatures to reuse common attributes and methods.
 This reduces duplicate code and makes the program
 easier to maintain and expand.
+
+## Phase 2
+
+A Dragon IS-A Creature because it extends the Creature
+class. Inheritance allows subclasses to reuse common
+attributes and methods without duplicating code.
+Each subclass overrides react() to provide its own behavior.
