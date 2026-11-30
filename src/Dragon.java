@@ -8,4 +8,9 @@ public class Dragon extends Creature {
     public void react() {
         System.out.println("Dragon breathes fire!");
     }
+
+    @Override
+    public void verifyContainment() {
+        System.out.println("Dragon containment modified.");
+    }
 }

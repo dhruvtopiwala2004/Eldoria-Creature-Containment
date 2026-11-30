@@ -11,9 +11,7 @@ public class Main {
         System.out.println("---------------------------");
 
         for (Creature creature : roster) {
-            System.out.println("Name: " + creature.getName());
-            System.out.println("Threat Level: " + creature.getThreatLevel());
-
+            creature.verifyContainment();
             creature.react();
 
             System.out.println();

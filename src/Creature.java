@@ -18,4 +18,10 @@ public class Creature {
     public void react() {
         System.out.println("Creature responds to containment.");
     }
+
+    public final void verifyContainment() {
+        System.out.println("Containment Status: Secured");
+        System.out.println("Name: " + name);
+        System.out.println("Threat Level: " + threatLevel);
+    }
 }

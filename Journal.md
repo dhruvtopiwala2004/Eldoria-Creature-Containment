@@ -20,3 +20,10 @@ Polymorphism allows different creature types to be stored
 in a single array and processed using one loop.
 Each creature executes its own react() method.
 New creature types can be added without changing the loop.
+
+## Phase 4
+
+A final method prevents subclasses from overriding
+important functionality. This maintains consistent
+behavior and prevents developers from accidentally
+changing important containment protocols.
